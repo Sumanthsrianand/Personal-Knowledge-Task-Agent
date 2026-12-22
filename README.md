@@ -23,8 +23,8 @@ flowchart TD
 
 ```bash
 # 1) Clone and enter the project
-git clone <your-repo-url>
-cd <your-repo-folder>
+git clone  https://github.com/Sumanthsrianand/Personal-Knowledge-Task-Agent
+cd Personal-Knowledge-Task-Agent
 
 # 2) Create and activate a virtual environment
 python -m venv .venv
